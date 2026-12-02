@@ -8,7 +8,7 @@ $$
 
 The calculation uses four cluster-graph types and 176 partitions of 15. The resulting certificate is checked using exact integer and rational arithmetic.
 
-Using this value, we disproved a conjecture published in the *Journal of the London Mathematical Society*. For more details, see [our manuscript](https://www.overleaf.com/project/6adf9674ea4194e2d6cffcf0/share?utm_source=chatgpt.com#1e206abcb3bdd89e3634eed4b8dfaa427eec62296a620e12).
+Using this value, we disproved a conjecture published in the *Journal of the London Mathematical Society*. For more details, see [our manuscript](https://www.overleaf.com/project/6adf9674ea4194e2d6cffcf0)(https://www.overleaf.com/project/6adf9674ea4194e2d6cffcf0/share?utm_source=chatgpt.com#1e206abcb3bdd89e3634eed4b8dfaa427eec62296a620e12).
 ## Files
 
 | File | Purpose |
